@@ -1,0 +1,72 @@
+[
+  {
+    "Usuario": "vn",
+    "Senha": "123456",
+    "HardwareId": "7BBEF6A959454784C4737124FCB54925D4D004B023FDE8557567E2952E1DEAF6",
+    "Aprovada": false,
+    "DataCriacao": "2026-04-08T20:42:35.6425242-03:00"
+  },
+  {
+    "Usuario": "vn6",
+    "Senha": "1234",
+    "HardwareId": "7BBEF6A959454784C4737124FCB54925D4D004B023FDE8557567E2952E1DEAF6",
+    "Aprovada": false,
+    "DataCriacao": "2026-04-08T20:50:25.9764505-03:00"
+  },
+  {
+    "Usuario": "vn09",
+    "Senha": "1234",
+    "HardwareId": "7BBEF6A959454784C4737124FCB54925D4D004B023FDE8557567E2952E1DEAF6",
+    "Aprovada": false,
+    "DataCriacao": "2026-04-08T21:01:07.8588959-03:00"
+  },
+  {
+    "Usuario": "vn099",
+    "Senha": "1234",
+    "HardwareId": "7BBEF6A959454784C4737124FCB54925D4D004B023FDE8557567E2952E1DEAF6",
+    "Aprovada": false,
+    "DataCriacao": "2026-04-08T21:03:56.0692327-03:00"
+  },
+  {
+    "Usuario": "gabriel",
+    "Senha": "1234",
+    "HardwareId": "7BBEF6A959454784C4737124FCB54925D4D004B023FDE8557567E2952E1DEAF6",
+    "Aprovada": false,
+    "DataCriacao": "2026-04-08T21:24:02.6448991-03:00"
+  },
+  {
+    "Usuario": "gg",
+    "Senha": "1234",
+    "HardwareId": "7BBEF6A959454784C4737124FCB54925D4D004B023FDE8557567E2952E1DEAF6",
+    "Aprovada": false,
+    "DataCriacao": "2026-04-08T22:40:17.596314-03:00"
+  },
+  {
+    "Usuario": "bi",
+    "Senha": "1234",
+    "HardwareId": "7BBEF6A959454784C4737124FCB54925D4D004B023FDE8557567E2952E1DEAF6",
+    "Aprovada": false,
+    "DataCriacao": "2026-04-08T22:54:32.2440321-03:00"
+  },
+  {
+    "Usuario": "vnn",
+    "Senha": "1234",
+    "HardwareId": "7BBEF6A959454784C4737124FCB54925D4D004B023FDE8557567E2952E1DEAF6",
+    "Aprovada": false,
+    "DataCriacao": "2026-04-13T11:06:58.99194-03:00"
+  },
+  {
+    "Usuario": "vn7",
+    "Senha": "1234",
+    "HardwareId": "7BBEF6A959454784C4737124FCB54925D4D004B023FDE8557567E2952E1DEAF6",
+    "Aprovada": false,
+    "DataCriacao": "2026-04-13T12:17:02.7691048-03:00"
+  },
+  {
+    "Usuario": "vn77",
+    "Senha": "1234",
+    "HardwareId": "7BBEF6A959454784C4737124FCB54925D4D004B023FDE8557567E2952E1DEAF6",
+    "Aprovada": false,
+    "DataCriacao": "2026-04-13T14:56:44.687374-03:00"
+  }
+]

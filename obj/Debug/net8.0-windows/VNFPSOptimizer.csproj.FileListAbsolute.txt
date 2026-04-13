@@ -1,0 +1,21 @@
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\bin\Debug\net8.0-windows\System.CodeDom.dll
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\bin\Debug\net8.0-windows\System.Management.dll
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\bin\Debug\net8.0-windows\System.ServiceProcess.ServiceController.dll
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Management.dll
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.ServiceProcess.ServiceController.dll
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\obj\Debug\net8.0-windows\VNFPSOptimizer.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\obj\Debug\net8.0-windows\VNFPSOptimizer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\obj\Debug\net8.0-windows\VNFPSOptimizer.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\obj\Debug\net8.0-windows\VNFPSOptimizer.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\obj\Debug\net8.0-windows\VNFPSOptimizer.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\obj\Debug\net8.0-windows\VNFPSOpt.C01B3153.Up2Date
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\obj\Debug\net8.0-windows\VNFPSOptimizer.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\bin\Debug\net8.0-windows\VN Optimizer.exe
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\bin\Debug\net8.0-windows\VN Optimizer.deps.json
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\bin\Debug\net8.0-windows\VN Optimizer.runtimeconfig.json
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\bin\Debug\net8.0-windows\VN Optimizer.dll
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\bin\Debug\net8.0-windows\VN Optimizer.pdb
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\obj\Debug\net8.0-windows\VN Optimizer.dll
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\obj\Debug\net8.0-windows\refint\VN Optimizer.dll
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\obj\Debug\net8.0-windows\VN Optimizer.pdb
+C:\Users\Administrator\Desktop\DEV\VNFPSOptimizer\obj\Debug\net8.0-windows\ref\VN Optimizer.dll
